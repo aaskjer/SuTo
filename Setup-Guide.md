@@ -245,5 +245,5 @@ In the Streamer.bot folder:
 |---|---|
 | `Suggestions To\SuTo-Settings.json` | Everything the window saves, the webhook URLs included. Keep it to yourself. |
 | `Suggestions To\SuTo-Settings.json.bak` | The settings before the last save. |
-| `Suggestions To\uiframework.layout.json` | Your layout of the window: theme, language, renamed or hidden pages and fields. |
+| `Suggestions To\UIFramework\uiframework.layout.json` | Your layout of the window: theme, language, renamed or hidden pages and fields. |
 | `UIFramework\lib\<version>\UIFramework.dll` | The window itself, [UIFramework for streamer.bot](https://github.com/aaskjer/UIFramework-Streamer.bot) 2.7.0 or newer. It is not part of the import: the settings action downloads it the first time the window opens and offers the update when an older one is there. |
